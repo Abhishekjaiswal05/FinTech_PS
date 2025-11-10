@@ -1,87 +1,59 @@
-# 🛡️ Aegis — AI-Powered FinTech Fraud Detection Platform  
+💳 AI-Powered Fraud Detection & Prevention System
+🏦 Project Domain: Fintech | AI | Cybersecurity
+--------------------------------------------------------------------------------------------------------------------------
+**🌍 Overview****
+With the rapid growth of digital banking, online payments, and fintech services, financial fraud has become a critical global issue. Fraudsters use advanced techniques such as phishing, identity theft, and transaction laundering to exploit financial systems.
+Traditional rule-based fraud detection often fails to detect new or evolving fraud patterns.
 
-### 🚀 Real-Time Fraud Prevention Using AI & Machine Learning  
+To overcome these challenges, we propose an AI-integrated real-time fraud detection and prevention system that uses machine learning, behavioral analytics, and anomaly detection to identify suspicious activities before financial damage occurs.
 
----
+**🎯 Problem Statement**
+Traditional financial systems lack adaptability against emerging fraud types.
+They often:
+Generate false positives (blocking genuine users)
+Fail to detect new or subtle fraud patterns
+Lack real-time detection and explainability
+Hence, there is a strong need for an AI-powered, adaptive, and explainable fraud prevention system that ensures both security and user convenience.
 
-## 🌐 Background  
+**💡 Proposed Solution**
+We have built an AI-based Fraud Detection Platform that:
+Monitors real-time transactions
+Detects anomalous or suspicious behavior
+Assigns a risk score to every transaction
+Provides a visual dashboard for analysts
+Works even in low-connectivity environments using edge AI
+Our model learns continuously from new patterns, improving detection accuracy and reducing false alarms.
 
-With the rise of **digital banking**, **UPI payments**, and **fintech platforms**, fraud has become more sophisticated — including phishing, identity theft, and transaction laundering.  
-Traditional rule-based systems often fail to detect **emerging fraudulent patterns**, leading to massive financial and data losses.  
-**Aegis** aims to solve this with an **AI-integrated fraud detection system** capable of **real-time analysis** and **offline decision-making** — empowering both **banks** and **fintech startups**.
+**⚙️ Key Features**
+✅ Real-time Fraud Detection – Detects and flags suspicious transactions instantly
+✅ AI/ML Models – Uses machine learning algorithms (Random Forest, Isolation Forest, or LSTM)
+✅ Explainable AI (XAI) – Ensures transparency of decisions
+✅ User Authentication – Biometric/OTP verification for high-risk transactions
+✅ Risk Scoring System – Assigns a fraud probability score to each transaction
+✅ Data Privacy & Compliance – GDPR, RBI, and PCI DSS standards
+✅ Visualization Dashboard – Displays transaction stats, alerts, and fraud insights
 
----
+<img width="843" height="561" alt="image" src="https://github.com/user-attachments/assets/a12141de-1228-4517-9a45-e39a22c00dfc" />
 
-## 🎯 Problem Statement  
+📊 Workflow Diagram
+<img width="734" height="777" alt="image" src="https://github.com/user-attachments/assets/5e2efd0c-c257-4682-955b-ae38e47aa289" />
 
-Develop an AI-powered, real-time fraud prevention system that:  
-- Detects **anomalous transactions** using ML models.  
-- Works for both **large banks** and **small fintech startups**.  
-- Ensures **data privacy and compliance** (GDPR, PCI DSS, RBI).  
-- Provides **risk scores** and actionable alerts.  
-- Functions even in **limited network areas** using edge AI.  
-
----
-
-## 🧠 Solution Overview  
-
-**Aegis** is an intelligent fraud detection platform built with:  
-- **Python (Flask)** for backend API  
-- **Machine Learning (Random Forest / Anomaly Detection)**  
-- **React.js + Chart.js** for real-time monitoring dashboard  
-- **SQLite / CSV** for storing transaction data  
-- **Explainable AI (XAI)** to make model outputs transparent  
-
----
-
-⚙️ Tech Stack
-Layer	                    Technology
-Frontend	             React.js, Chart.js, CSS3
-Backend	               Python (Flask)
-Machine Learning       Scikit-learn, Pandas, NumPy
-Database            	SQLite / CSV (for prototype)
-Explainability	      SHAP / LIME (optional for demo)
-Security            	HTTPS, Data masking, Role-based access
-
-🧮 Features
-✅ Real-time fraud detection pipeline
-✅ Risk scoring model with anomaly detection
-✅ Data visualization dashboard
-✅ Biometric / OTP-based verification (optional module)
-✅ Works even with limited connectivity (edge decision mode)
-✅ Explainable AI — model transparency for financial regulators
-
-Aegis-FinTech-Fraud-Detector/
+🧩 Project Structure
+fintech-fraud-detection/
 │
-├── backend/
-│   ├── app.py                 # Flask API (fraud detection endpoint)
-│   ├── model.pkl              # Trained ML model
-│   ├── requirements.txt       # Python dependencies
-│   └── dataset.csv            # Sample transaction data
+├── data/
+│   ├── transactions.csv
 │
-├── frontend/
-│   ├── public/
-│   │   └── index.html
-│   └── src/
-│       ├── App.js
-│       ├── index.js
-│       ├── styles.css
-│       └── components/
-│           ├── Dashboard.js
-│           └── RiskChart.js
+├── model/
+│   ├── fraud_model.pkl
+│   ├── training_script.py
 │
-└── README.md
-
-🖥️  Frontend (React.js Dashboard)
-Aegis Dashboard acts as the command center for monitoring fraud in real time.
-Dashboard Highlights:
-Real-time transaction monitoring
-Color-coded fraud alerts (🟢 Safe / 🔴 Risky)
-Graphs for transaction trends using Chart.js
-Search, sort, and filter features for large datasets
-Secure admin login (optional)
-
-🌟 Conclusion
-Aegis represents a step toward the future of secure and intelligent financial ecosystems.
-By combining AI, real-time analytics, and explainability, it establishes a foundation for trustworthy fintech infrastructure — bridging the gap between innovation and security.
-This system can be scaled globally, ensuring financial integrity, regulatory compliance, and user trust in every digital transaction.
+├── static/
+│   ├── style.css
+│
+├── templates/
+│   ├── index.html
+│
+├── app.py
+├── requirements.txt
+├── README.md
